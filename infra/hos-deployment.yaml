@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hos-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: hos
+  template:
+    metadata:
+      labels:
+        app: hos
+    spec:
+      containers:
+        - name: hos
+          image: ymh53/hostile
+          ports:
+            - containerPort: 8000
