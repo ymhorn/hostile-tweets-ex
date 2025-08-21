@@ -48,3 +48,11 @@ class TweetProcess:
                 return weapon
         return weapon
 
+    @staticmethod
+    def weapon_list(path):
+        w_list = []
+        with open(path) as f:
+            for weapon in f:
+                weapon = weapon.strip('\n')
+                w_list.append(weapon)
+        return w_list

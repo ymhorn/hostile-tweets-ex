@@ -31,6 +31,6 @@ for index, row in b.iterrows():
     dic1['wea'] = c.weapon_mentioned(row['Text'],e)
     ls.append(dic1)
 
-print(ls)
+# print(ls)
 
-# print(b)
+print(b)
