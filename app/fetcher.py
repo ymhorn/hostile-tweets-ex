@@ -1,10 +1,5 @@
 import pandas as pd
 import pymongo
-#
-# a = pymongo.MongoClient('mongodb+srv://IRGC:iraniraniran@iranmaldb.gurutam.mongodb.net/')
-#
-# b = a.IranMalDB
-
 
 class CollectionFetcher:
     def __init__(self,uri,DB):
@@ -18,6 +13,6 @@ class CollectionFetcher:
         df = pd.DataFrame.from_records(list_docs)
         return df
 
-a = CollectionFetcher('mongodb+srv://IRGC:iraniraniran@iranmaldb.gurutam.mongodb.net/','IranMalDB')
-
-print(a.list_docs_df('tweets'))
+# a = CollectionFetcher('mongodb+srv://IRGC:iraniraniran@iranmaldb.gurutam.mongodb.net/','IranMalDB')
+#
+# print(a.list_docs_df('tweets'))
