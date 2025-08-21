@@ -12,7 +12,3 @@ class CollectionFetcher:
             list_docs.append(doc)
         df = pd.DataFrame.from_records(list_docs)
         return df
-
-# a = CollectionFetcher('mongodb+srv://IRGC:iraniraniran@iranmaldb.gurutam.mongodb.net/','IranMalDB')
-#
-# print(a.list_docs_df('tweets'))
